@@ -1,0 +1,8 @@
+This is "Janie," an Expo (React Native) app using Expo Router, TypeScript, and Supabase for auth, database, storage, and realtime messaging.
+- Use the generated types in types/supabase.ts for all DB queries.
+- Auth session persistence uses AsyncStorage via lib/supabase.ts — never use localStorage.
+- Always respect Row Level Security — never use the service role key on the client.
+- Use expo-image-picker for artwork photo uploads (bucket: artwork-images) and expo-document-picker for supporting documents (bucket: artwork-documents).
+- Screens live in /app (Expo Router file-based routing), shared components in /components.
+- Use Supabase Realtime channels for live message updates in chat screens.
+- Style with StyleSheet.create or NativeWind — pick one and stay consistent.
