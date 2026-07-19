@@ -39,6 +39,35 @@ export type Database = {
         };
         Relationships: [];
       };
+      sub_art_categories: {
+        Row: {
+          id: string;
+          category_id: string;
+          name: string;
+          sort_order: number | null;
+        };
+        Insert: {
+          id?: string;
+          category_id: string;
+          name: string;
+          sort_order?: number | null;
+        };
+        Update: {
+          id?: string;
+          category_id?: string;
+          name?: string;
+          sort_order?: number | null;
+        };
+        Relationships: [
+          {
+            foreignKeyName: 'sub_art_categories_category_id_fkey';
+            columns: ['category_id'];
+            isOneToOne: false;
+            referencedRelation: 'art_categories';
+            referencedColumns: ['id'];
+          },
+        ];
+      };
       artwork_files: {
         Row: {
           id: string;
